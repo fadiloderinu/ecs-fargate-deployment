@@ -1,0 +1,34 @@
+# Example terraform.tfvars file
+# Uncomment and fill in the container_image with your Docker image URI
+
+# aws_region = "us-east-1"
+# app_name   = "docker-nodejs"
+
+# Required: Docker image URI from Amazon ECR or Docker Hub
+# Example format:
+# - ECR: "123456789012.dkr.ecr.us-east-1.amazonaws.com/docker-nodejs:latest"
+# - Docker Hub: "myusername/docker-nodejs:latest"
+# container_image = "505285757529.dkr.ecr.us-east-1.amazonaws.com/todoapp:latest"
+
+# Optional: Override default values
+# vpc_cidr                = "10.0.0.0/16"
+# public_subnet_cidr      = "10.0.1.0/24"
+# private_subnet_cidr     = "10.0.2.0/24"
+# container_port          = 3000
+# task_cpu                = "256"
+# task_memory             = "512"
+# desired_count           = 1
+# min_capacity            = 1
+# max_capacity            = 4
+# log_retention_days      = 7
+
+# container_environment_variables = [
+#   {
+#     name  = "NODE_ENV"
+#     value = "production"
+#   },
+#   {
+#     name  = "DATABASE_URL"
+#     value = "postgresql://user:pass@host/db"
+#   }
+# ]
